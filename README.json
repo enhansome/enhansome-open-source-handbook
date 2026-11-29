@@ -117,11 +117,11 @@
                 "id": 29887499,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-28T12:47:14Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-29T15:19:45Z",
+                "open_issues": 5,
                 "owner": "dkhamsing",
                 "repo": "open-source-ios-apps",
-                "stars": 53523,
+                "stars": 53537,
                 "topics": [
                   "app",
                   "apple",
@@ -163,7 +163,7 @@
                 "open_issues": 33,
                 "owner": "willianjusten",
                 "repo": "awesome-audio-visualization",
-                "stars": 5120,
+                "stars": 5119,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:12.505Z"
@@ -185,11 +185,11 @@
                     "id": 26898879,
                     "language": null,
                     "license": "MIT",
-                    "last_commit": "2026-11-28T17:38:19Z",
-                    "open_issues": 171,
+                    "last_commit": "2026-11-29T17:57:30Z",
+                    "open_issues": 172,
                     "owner": "awesomedata",
                     "repo": "awesome-public-datasets",
-                    "stars": 80543,
+                    "stars": 80553,
                     "topics": [
                       "aaron-swartz",
                       "awesome-public-datasets",
@@ -215,7 +215,7 @@
                     "open_issues": 41,
                     "owner": "josephmisiti",
                     "repo": "awesome-machine-learning",
-                    "stars": 74930,
+                    "stars": 74939,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:59:12.505Z"
@@ -254,10 +254,10 @@
                     "language": null,
                     "license": "CC0-1.0",
                     "last_commit": "2026-11-20T23:32:14Z",
-                    "open_issues": 3,
+                    "open_issues": 4,
                     "owner": "keon",
                     "repo": "awesome-nlp",
-                    "stars": 19187,
+                    "stars": 19192,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -290,11 +290,11 @@
                     "id": 26898879,
                     "language": null,
                     "license": "MIT",
-                    "last_commit": "2026-11-28T17:38:19Z",
-                    "open_issues": 171,
+                    "last_commit": "2026-11-29T17:57:30Z",
+                    "open_issues": 172,
                     "owner": "awesomedata",
                     "repo": "awesome-public-datasets",
-                    "stars": 80543,
+                    "stars": 80553,
                     "topics": [
                       "aaron-swartz",
                       "awesome-public-datasets",
@@ -389,7 +389,7 @@
             "open_issues": 12,
             "owner": "timqian",
             "repo": "open-source-jobs",
-            "stars": 3115,
+            "stars": 3116,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:12.505Z"
@@ -399,7 +399,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:48:03.456Z",
+    "last_updated": "2026-11-29T18:16:52.544Z",
     "original_repository_info": {
       "archived": false,
       "description": "⭐️ Open source projects for all skill levels",
