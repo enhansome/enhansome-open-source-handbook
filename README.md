@@ -35,32 +35,32 @@ Open Source Handbook is a resource for people of **all skill and experience leve
     * [How to fork repos & make pull requests](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
   * Finding Projects
     * [Beginner projects](https://github.com/showcases/great-for-new-contributors)
-    * [Beginner projects (more!)](https://github.com/MunGell/awesome-for-beginners) ⭐ 91,958 | 🐛 193 | 📅 2026-11-24
+    * [Beginner projects (more!)](https://github.com/MunGell/awesome-for-beginners) ⭐ 92,015 | 🐛 193 | 📅 2026-11-24
     * [Searching GitHub](https://help.github.com/articles/finding-open-source-projects-on-github/)
 
 ## Collections
 
 * **Collections by Category**
-  * [iOS development](https://github.com/dkhamsing/open-source-ios-apps/blob/master/APPSTORE.md#apple-watch) ⭐ 53,566 | 🐛 6 | 📅 2026-11-30
+  * [iOS development](https://github.com/dkhamsing/open-source-ios-apps/blob/master/APPSTORE.md#apple-watch) ⭐ 53,590 | 🐛 5 | 📅 2026-12-01
     * [ARKit](https://github.com/olucurious/Awesome-ARKit) ⭐ 7,993 | 🐛 8 | 🌐 Swift | 📅 2024-05-09
     * [Swift Playgrounds](https://github.com/uraimo/Awesome-Swift-Playgrounds) ⭐ 4,394 | 🐛 1 | 🌐 Swift | 📅 2026-04-02
     * [Core ML models](https://github.com/SwiftBrain/awesome-CoreML-models) ⭐ 587 | 🐛 4 | 📅 2019-12-07
     * [Objective-C apps](categories/objective-c.md)
     * [Swift apps](categories/swift.md)
-  * [Audio visualization](https://github.com/willianjusten/awesome-audio-visualization) ⭐ 5,120 | 🐛 36 | 🌐 Shell | 📅 2026-08-13
+  * [Audio visualization](https://github.com/willianjusten/awesome-audio-visualization) ⭐ 5,121 | 🐛 37 | 🌐 Shell | 📅 2026-08-13
   * [Android development](https://f-droid.org/)
   * Artificial Intelligence (AI)
-    * [Datasets](https://github.com/awesomedata/awesome-public-datasets/blob/master/README.rst) ⭐ 80,587 | 🐛 172 | 📅 2026-11-30
-    * [Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,944 | 🐛 41 | 🌐 Python | 📅 2026-11-30
-    * [Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,671 | 🐛 97 | 📅 2024-05-17
-    * [Natural Language Processing (NLP)](https://github.com/keon/awesome-nlp) ⭐ 19,194 | 🐛 6 | 📅 2026-11-20
+    * [Datasets](https://github.com/awesomedata/awesome-public-datasets/blob/master/README.rst) ⭐ 80,601 | 🐛 172 | 📅 2026-12-02
+    * [Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,952 | 🐛 43 | 🌐 Python | 📅 2026-11-30
+    * [Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,674 | 🐛 97 | 📅 2024-05-17
+    * [Natural Language Processing (NLP)](https://github.com/keon/awesome-nlp) ⭐ 19,196 | 🐛 10 | 📅 2026-11-20
   * [Big data](categories/big-data.md)
-    * [Datasets](https://github.com/awesomedata/awesome-public-datasets/blob/master/README.rst) ⭐ 80,587 | 🐛 172 | 📅 2026-11-30
+    * [Datasets](https://github.com/awesomedata/awesome-public-datasets/blob/master/README.rst) ⭐ 80,601 | 🐛 172 | 📅 2026-12-02
   * [Frameworks](https://github.com/topics/framework)
   * [Gaming](https://gist.github.com/roachhd/d579b58148d7e36a6b72)
   * [Security](https://github.com/topics/security)
   * Web development
-    * [Front-end tools and resources](https://github.com/MilanAryal/web-development-resources) ⭐ 221 | 🐛 25 | 📅 2024-08-10
+    * [Front-end tools and resources](https://github.com/MilanAryal/web-development-resources) ⭐ 222 | 🐛 25 | 📅 2024-08-10
     * [GitHub Pages](categories/github-pages.md)
 
 [return to top](README.md)
@@ -112,7 +112,7 @@ Open Source Handbook is a resource for people of **all skill and experience leve
 ## Open Source Internships, Competitions, and Careers
 
 * [Internships and Competitions](https://github.com/tapaswenipathak/Open-Source-Programs) ⚠️ Archived
-* [Careers](https://github.com/t9tio/open-source-jobs) ⭐ 3,116 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-18
+* [Careers](https://github.com/t9tio/open-source-jobs) ⭐ 3,117 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-18
 
 [return to top](README.md)
 
@@ -132,4 +132,4 @@ We would love for you to contribute! Please [fork and make a pull request](https
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
